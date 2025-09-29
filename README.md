@@ -1,0 +1,1 @@
+A basic ML model using game data taken from the LCK, LPL, LTA and LEC, using a number of feature vectors like kills, deaths, dragons and gold to attempt to make predictions of a win or loss depending on those feature vectors. 
